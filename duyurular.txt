@@ -1,0 +1,4 @@
+21 Aralık 2026: Python ile Biyolojik Veri Analizi Atölyesi
+23 Aralık 2026: Yapay Zekâ ve Biyoinformatik Semineri
+25 Aralık 2026: Linux ile Sunucu Yönetimi Uygulaması
+28 Aralık 2026: Makine Öğrenmesi ile Bakteri Türlerinin Tanımlanması Semineri
