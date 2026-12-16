@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 halil halil 507 Dec 17 00:43 kulup-2026-12-17.tar.gz
+srv/kulup/
+srv/kulup/index.html
